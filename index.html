@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📝 Gestor de Tareas</h1>
+
+        <!-- Este es un formulario para agregar tarea -->
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Escribir una nueva tarea..."
+                maxlength="100"
+            />
+            <select id="prioritySelect">
+                <option value="alta">🔴 Alta</option>
+                <option value="media">🟡 Media</option>
+                <option value="baja">🟢 Baja</option>
+            </select>
+            <button id="addBtn">Agregar</button>
+        </div>
+
+        <!-- Filtros -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="todas">Todas</button>
+            <button class="filter-btn" data-filter="pendiente">Pendientes</button>
+            <button class="filter-btn" data-filter="completada">Completadas</button>
+        </div>
+
+        <!-- Contador -->
+        <div class="counter">
+            <span id="taskCounter">0 tareas pendientes</span>
+        </div>
+
+        <!-- Lista de tareas -->
+        <ul id="taskList"></ul>
+
+        <!-- Botón para limpiar -->
+        <button id="clearBtn">🗑️ Limpiar los completados</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
